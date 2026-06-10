@@ -1,0 +1,9 @@
+40 40 2 2 37 37 2.5
+WEATHER 24 3.5 8.0 0.0
+5 5 8.5 3 shelling
+5 6 7.0 2 shelling
+10 10 9.0 5 conflict
+10 11 8.0 3 conflict
+15 15 6.5 2 blocked
+7 20 5.0 1 fire
+25 12 7.5 4 sniper
